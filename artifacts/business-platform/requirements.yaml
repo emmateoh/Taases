@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "For premium smooth entrance animations and scroll effects"
+  "embla-carousel-react": "For the requested responsive image carousel"
+  "embla-carousel-autoplay": "For auto-sliding the homepage carousel"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+
+images:
+  - path: "artifacts/business-platform/public/images/hero-bg.png"
+    description: "Dark sophisticated abstract corporate background with subtle gold and deep red light leaks, premium feeling"
+    aspect_ratio: "16:9"
+  - path: "artifacts/business-platform/public/images/consulting-bg.png"
+    description: "Dark elegant modern corporate architecture abstract, mostly black with sharp geometric lines and subtle gold accents"
+    aspect_ratio: "16:9"
+  - path: "artifacts/business-platform/public/images/pattern-bg.png"
+    description: "Subtle dark geometric mesh pattern for section backgrounds, barely visible on a #0D0D0D background"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a static frontend-only app as no API specifications were provided.
+  - Implements a strict dark theme using the exact requested brand colors (#B71D2D for Deep Red, #BBAD66 for Gold/Olive).
+  - Uses standard local state for form interactions to demonstrate UI completeness.
